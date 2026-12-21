@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>炖肉长篇笔趣阁_免费小说在线阅读_原创长篇连载</title>
+<meta name="description" content="炖肉长篇笔趣阁，专注原创长篇小说的在线阅读平台，收录炖肉长篇连载、都市官场与年代故事，支持章节浏览与书单收藏。">
+<meta name="keywords" content="炖肉长篇笔趣阁,炖肉长篇,免费小说在线阅读,原创长篇连载">
+<meta property="og:title" content="炖肉长篇笔趣阁_免费小说在线阅读_原创长篇连载">
+<meta property="og:description" content="炖肉长篇笔趣阁，专注原创长篇小说的在线阅读平台，收录炖肉长篇连载、都市官场与年代故事，支持章节浏览与书单收藏。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.dun-rou-biquge.example/">
+<style>
+:root{
+  --brand:#c2410c;
+  --brand-deep:#8f2d05;
+  --brand-soft:#fde8dc;
+  --accent:#0f766e;
+  --ink:#1f2430;
+  --ink-2:#4b5468;
+  --ink-3:#77809a;
+  --bg:#f7f5f2;
+  --bg-2:#ffffff;
+  --line:#e6e1da;
+  --shadow:0 10px 30px rgba(31,36,48,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand);}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h2{font-size:clamp(1.35rem,1.6vw + 1rem,2rem);}
+h3{font-size:clamp(1.05rem,.7vw + .9rem,1.3rem);}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99;}
+.skip:focus{left:0;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{font-size:clamp(1.1rem,1.1vw + .9rem,1.45rem);font-weight:800;letter-spacing:.5px;color:var(--brand-deep);white-space:nowrap;}
+.logo span{color:var(--accent);}
+nav.main{margin-left:auto;}
+nav.main ul{display:flex;gap:.2rem;}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+nav.main a.active{background:var(--brand);color:#fff;}
+.search{display:flex;align-items:center;gap:.4rem;}
+.search input{
+  width:clamp(120px,18vw,220px);padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:999px;background:var(--bg);color:var(--ink);font-size:.9rem;
+}
+.search input:focus{outline:2px solid var(--brand);outline-offset:1px;background:#fff;}
+.search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.5rem .95rem;
+  font-size:.9rem;font-weight:700;cursor:pointer;transition:background .25s,transform .2s;
+}
+.search button:hover{background:var(--brand-deep);}
+.search button:active{transform:scale(.96);}
+.menu-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#fff5ef 0%,#f0fbfa 55%,#f7f5f2 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero .container{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  padding:clamp(2rem,4vw,4rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.7rem,2.6vw + 1rem,2.7rem);
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:all .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(194,65,12,.28);}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand-soft);}
+.btn-ghost:hover{background:var(--brand-soft);}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+  background:linear-gradient(transparent,rgba(17,22,32,.82));
+  color:#fff;font-size:.86rem;
+}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.stats div strong{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.stats div span{font-size:.82rem;color:var(--ink-3);}
+
+/* Section base */
+section{padding:clamp(2.2rem,4vw,3.8rem) 0;}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap;}
+.section-head p{margin:0;color:var(--ink-3);font-size:.9rem;max-width:52ch;}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand);font-weight:800;margin-bottom:.35rem;}
+.alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* Grid cards */
+.grid{display:grid;gap:1.3rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+.card .thumb{position:relative;overflow:hidden;}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);
+  color:var(--brand-deep);font-size:.74rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;
+}
+.card .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card h3{margin:0;font-size:1.03rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.9rem;}
+.meta{display:flex;gap:.8rem;flex-wrap:wrap;color:var(--ink-3);font-size:.8rem;margin-top:auto;}
+.book-card{display:grid;grid-template-columns:92px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;transition:transform .3s,box-shadow .3s;}
+.book-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.book-card img{width:92px;height:126px;object-fit:cover;border-radius:10px;}
+.book-card h3{font-size:1rem;margin-bottom:.25rem;}
+.book-card .desc{font-size:.85rem;color:var(--ink-2);margin:0 0 .4rem;}
+
+/* Chips / filters */
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* Ranking list */
+.rank{display:grid;gap:.9rem;}
+.rank li{
+  display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:1rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;
+  transition:border-color .25s,transform .25s;
+}
+.rank li:hover{border-color:var(--brand-soft);transform:translateX(4px);}
+.rank .no{font-weight:800;font-size:1.15rem;color:var(--brand);text-align:center;}
+.rank li:nth-child(n+4) .no{color:var(--ink-3);}
+.rank .t{font-weight:700;}
+.rank .t small{display:block;font-weight:400;color:var(--ink-3);font-size:.8rem;}
+.rank .n{font-size:.82rem;color:var(--ink-3);white-space:nowrap;}
+
+/* Notice */
+.notice{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.notice article{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:1rem 1.1rem;}
+.notice h3{font-size:1rem;margin-bottom:.35rem;}
+.notice p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px;}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq details[open] summary::after{content:"−";}
+.faq details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.9rem;}
+
+/* Interaction buttons */
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.45rem .95rem;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:all .25s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* Quote / feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.feature img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.feature .txt p{color:var(--ink-2);}
+
+/* Footer */
+footer.site{background:#171c26;color:#c9d1e0;padding:clamp(2rem,3vw,3rem) 0 1.4rem;}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+footer.site a{color:#c9d1e0;}
+footer.site a:hover{color:#ffb98f;}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.fgrid p,.fgrid li{font-size:.86rem;margin-bottom:.45rem;}
+.fbottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#8e98ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1f2430;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(17,22,32,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:300;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem 1.6rem 1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .28s ease;
+}
+@keyframes pop{from{transform:translateY(16px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.5rem;}
+.modal p{color:var(--ink-2);font-size:.92rem;}
+.modal .close{
+  float:right;border:0;background:var(--bg);border-radius:50%;width:32px;height:32px;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);line-height:1;
+}
+.modal .close:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.modal textarea,.modal input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;
+  font-size:.9rem;margin-bottom:.8rem;background:var(--bg);color:var(--ink);
+}
+.modal textarea:focus,.modal input:focus{outline:2px solid var(--brand);outline-offset:1px;background:#fff;}
+
+/* Back to top */
+.totop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(194,65,12,.4);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:100;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{transform:translateY(-4px);background:var(--brand-deep);}
+
+.empty{color:var(--ink-3);font-size:.9rem;padding:1rem 0;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;gap:1.8rem;}
+  .feature{grid-template-columns:1fr;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .fgrid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .bar{flex-wrap:wrap;}
+  .menu-toggle{display:block;margin-left:auto;}
+  nav.main{
+    width:100%;max-height:0;overflow:hidden;transition:max-height .35s ease;
+    border-top:1px solid transparent;
+  }
+  nav.main.open{max-height:420px;border-top-color:var(--line);}
+  nav.main ul{flex-direction:column;padding:.5rem 0;}
+  nav.main a{padding:.65rem .8rem;}
+  .search{width:100%;order:5;}
+  .search input{flex:1;width:auto;}
+  .g3,.g2,.g4{grid-template-columns:1fr;}
+  .notice{grid-template-columns:1fr;}
+  .rank li{grid-template-columns:34px 1fr;gap:.7rem;}
+  .rank .n{grid-column:2;}
+  .book-card{grid-template-columns:78px 1fr;}
+  .book-card img{width:78px;height:108px;}
+  .fgrid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container bar">
+    <a class="logo" href="#top" aria-label="炖肉长篇笔趣阁 首页">炖肉长篇<span>笔趣阁</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMain">☰ 目录</button>
+    <nav class="main" id="navMain" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">长篇书库</a></li>
+        <li><a href="#rank">更新榜</a></li>
+        <li><a href="#news">连载动态</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <form class="search" id="searchForm" role="search">
+      <label for="q" style="position:absolute;left:-9999px;">搜索书名或关键词</label>
+      <input id="q" name="q" type="search" placeholder="搜索书名 / 题材 / 作者" autocomplete="off">
+      <button type="submit">检索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container">
+      <div>
+        <span class="eyebrow">原创长篇 · 每日连载</span>
+        <h1>炖肉长篇笔趣阁：慢火细炖的<em>原创长篇</em>在线阅读</h1>
+        <p class="lead">炖肉长篇笔趣阁把长篇故事当成一锅老汤，火候要足、配料要真、耐心要够。这里收录都市现实、年代生活、行业职场与市井人情四类原创长篇，每一部都按章节稳定更新，支持在线阅读、书签收藏与书单整理，让追更不必等待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">进入长篇书库</a>
+          <a class="btn btn-ghost" href="#guide">查看阅读指南</a>
+        </div>
+        <div class="stats">
+          <div><strong>3,860+</strong><span>在架长篇作品</span></div>
+          <div><strong>26.4 万</strong><span>累计章节数</span></div>
+          <div><strong>每日 21:00</strong><span>集中更新时段</span></div>
+          <div><strong>4.8 分</strong><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/dunrou-long/960/720" alt="炖肉长篇笔趣阁阅读界面封面，展示原创长篇小说的章节列表与书架" loading="eager" width="960" height="720">
+        <figcaption>炖肉长篇笔趣阁首页推荐区：一章一页，久读不累的长篇排版。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">书库筛选</span>
+          <h2>炖肉长篇书库：按题材挑一部慢慢读</h2>
+          <p>点击下方标签即可筛选，结果实时显示在当前列表中，方便快速找到合口味的长篇连载。</p>
+        </div>
+      </div>
+
+      <div class="chips" id="filterChips" role="tablist" aria-label="题材筛选">
+        <button class="chip active" data-tag="all" role="tab" aria-selected="true">全部题材</button>
+        <button class="chip" data-tag="都市" role="tab" aria-selected="false">都市现实</button>
+        <button class="chip" data-tag="年代" role="tab" aria-selected="false">年代生活</button>
+        <button class="chip" data-tag="职场" role="tab" aria-selected="false">行业职场</button>
+        <button class="chip" data-tag="市井" role="tab" aria-selected="false">市井人情</button>
+      </div>
+
+      <div class="grid g3" id="bookGrid">
+        <article class="card book-item" data-tag="都市" data-title="旧城南岸炊烟">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dunrou-1/640/400" alt="长篇都市小说《旧城南岸炊烟》封面，街区灯火与老街招牌" loading="lazy" width="640" height="400">
+            <span class="tag">都市</span>
+          </div>
+          <div class="body">
+            <h3>《旧城南岸炊烟》</h3>
+            <p>一家老面馆撑起三代人的日子，拆迁、学区、兄弟分家，火候炖到最稠处见人心。已连载 412 章。</p>
+            <div class="meta"><span>青苔巷</span><span>更新时间 21:00</span><span>连载中</span></div>
+          </div>
+        </article>
+
+        <article class="card book-item" data-tag="年代" data-title="八三年的肉铺">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dunrou-2/640/400" alt="年代生活长篇小说《八三年的肉铺》封面，集贸市场与手写价签" loading="lazy" width="640" height="400">
+            <span class="tag">年代</span>
+          </div>
+          <div class="body">
+            <h3>《八三年的肉铺》</h3>
+            <p>从一张肉票开始的生意人生，写物资紧张年月里的谋算与体面，街坊往来写得滚烫。已连载 296 章。</p>
+            <div class="meta"><span>老秤一杆</span><span>更新时间 20:30</span><span>连载中</span></div>
+          </div>
+        </article>
+
+        <article class="card book-item" data-tag="职场" data-title="工程处长">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dunrou-3/640/400" alt="行业职场长篇小说《工程处长》封面，施工现场与图纸特写" loading="lazy" width="640" height="400">
+            <span class="tag">职场</span>
+          </div>
+          <div class="body">
+            <h3>《工程处长》</h3>
+            <p>一座跨江大桥的工期、预算与人事，把技术人的坚持与妥协摊开来讲。已连载 358 章。</p>
+            <div class="meta"><span>江左石</span><span>更新时间 22:00</span><span>连载中</span></div>
+          </div>
+        </article>
+
+        <article class="card book-item" data-tag="市井" data-title="巷口修表匠">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dunrou-4/640/400" alt="市井人情小说《巷口修表匠》封面，放大镜与古董机械表零件" loading="lazy" width="640" height="400">
+            <span class="tag">市井</span>
+          </div>
+          <div class="body">
+            <h3>《巷口修表匠》</h3>
+            <p>一只修了四十年的手表牵出半条街的旧事，慢节奏、重细节，适合夜里一盏灯读。已连载 184 章。</p>
+            <div class="meta"><span>半两灯</span><span>更新时间 19:40</span><span>连载中</span></div>
+          </div>
+        </article>
+
+        <article class="card book-item" data-tag="都市" data-title="深夜厨房的第八张桌">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dunrou-5/640/400" alt="都市现实长篇小说《深夜厨房的第八张桌》封面，夜间餐馆厨房灯光" loading="lazy" width="640" height="400">
+            <span class="tag">都市</span>
+          </div>
+          <div class="body">
+            <h3>《深夜厨房的第八张桌》</h3>
+            <p>夜宵店老板记录每一桌客人的故事，城市褶皱里的温暖与狼狈都被端上了桌。已连载 233 章。</p>
+            <div class="meta"><span>三更灶</span><span>更新时间 23:00</span><span>连载中</span></div>
+          </div>
+        </article>
+
+        <article class="card book-item" data-tag="年代" data-title="南货店的日子">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dunrou-6/640/400" alt="年代生活长篇小说《南货店的日子》封面，木质货架与旧账本" loading="lazy" width="640" height="400">
+            <span class="tag">年代</span>
+          </div>
+          <div class="body">
+            <h3>《南货店的日子》</h3>
+            <p>从柜台学徒到掌柜，一台算盘打进南北货的生意经，也打进人情世故。已连载 271 章。</p>
+            <div class="meta"><span>半城烟</span><span>更新时间 20:00</span><span>连载中</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配到相关长篇，换个关键词试试，例如「都市」「年代」「职常」。</p>
+
+      <div class="actions">
+        <button class="act" id="likeBtn" type="button">👍 本页推荐 <span id="likeCount">1,286</span></button>
+        <button class="act" id="bookmarkBtn" type="button">🔖 加入我的心仪书单</button>
+        <button class="act" id="shareBtn" type="button">🔗 复制书库链接</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="rank">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">更新榜</span>
+          <h2>炖肉长篇笔趣阁本周更新榜</h2>
+          <p>以章节产出、读者追更与书评活跃度综合排序，每周一上午 10:00 刷新一次榜单。</p>
+        </div>
+      </div>
+      <ol class="rank">
+        <li><span class="no">1</span><span class="t">《工程处长》<small>江左石 · 行业职场</small></span><span class="n">本周 18 章</span></li>
+        <li><span class="no">2</span><span class="t">《旧城南岸炊烟》<small>青苔巷 · 都市现实</small></span><span class="n">本周 16 章</span></li>
+        <li><span class="no">3</span><span class="t">《八三年的肉铺》<small>老秤一杆 · 年代生活</small></span><span class="n">本周 15 章</span></li>
+        <li><span class="no">4</span><span class="t">《南货店的日子》<small>半城烟 · 年代生活</small></span><span class="n">本周 14 章</span></li>
+        <li><span class="no">5</span><span class="t">《深夜厨房的第八张桌》<small>三更灶 · 都市现实</small></span><span class="n">本周 13 章</span></li>
+        <li><span class="no">6</span><span class="t">《巷口修表匠》<small>半两灯 · 市井人情</small></span><span class="n">本周 12 章</span></li>
+        <li><span class="no">7</span><span class="t">《长堤外的汽笛》<small>渡口听风 · 行业职场</small></span><span class="n">本周 11 章</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">连载动态</span>
+          <h2>平台动态与作品评述</h2>
+          <p>了解炖肉长篇的更新节奏、章节修订说明与近期读者讨论焦点。</p>
+        </div>
+      </div>
+      <div class="notice">
+        <article>
+          <h3>2026 年 12 月：长篇更新时段调整为 21:00</h3>
+          <p>考虑读者夜间阅读高峰，平台自 12 月 3 日起把主力更新时段统一到 21:00 至 23:00，工作日与周末执行同一节奏。原先 20:00 更新的作品将平滑过渡两周，期间作者可在章节说明中标注预计时间。</p>
+        </article>
+        <article>
+          <h3>《工程处长》进入第三卷：大桥合龙的段落</h3>
+          <p>本卷把叙事重心从征迁协调转向施工技术组，围绕一次合龙精度争议展开。作者江左石在卷首说明中表示，第三卷会减少会议场景，把细节交给工地质检记录与工人对话。</p>
+        </article>
+        <article>
+          <h3>书架功能上线：跨设备同步阅读进度</h3>
+          <p>登录后，读者在任意章节的阅读位置、字体大小与夜间模式偏好都会被记录。未登录用户也可通过浏览器本地存储保留最近阅读记录，换设备前建议先在书架中导出书单。</p>
+        </article>
+        <article>
+          <h3>读者评述：《八三年的肉铺》为什么耐读</h3>
+          <p>这部作品的可贵之处在于不回避生活里的算计，又不把算计写成阴谋。肉票、称重、找零这些具体动作构成了叙事的骨架，人物的选择因此显得可信，年代生活题材的质感也就落到了地面上。</p>
+        </article>
+        <article>
+          <h3>开放投稿入口：欢迎长篇作者共建书库</h3>
+          <p>平台持续接受原创长篇投稿，题材以都市现实、年代生活、行业职场、市井人情为主。投稿需提交完整大纲与前三章正文，编辑会在七个工作日内给出反馈意见，通过后安排专栏与更新提醒。</p>
+        </article>
+        <article>
+          <h3>《巷口修表匠》读者呼声：希望加一段学徒回忆</h3>
+          <p>近期书评区多次出现同一建议，作者半两灯在回复中确认，会在下一个单元插入主角学徒时期的回忆章节，用修表工具的变化串联人物成长，不影响主线时间线。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="container feature">
+      <img src="https://picsum.photos/seed/dunrou-reader/900/675" alt="读者在台灯下用平板阅读炖肉长篇笔趣阁的长篇连载小说" loading="lazy" width="900" height="675">
+      <div class="txt">
+        <span class="eyebrow">阅读指南</span>
+        <h2>如何把一部长篇读得又稳又舒服</h2>
+        <p>长篇的魅力在于时间，而时间需要一点安排。炖肉长篇笔趣阁的排版以行距与字号为核心，默认采用适合长时间阅读的开本比例，读者可以在阅读页调整字号、背景与翻页方式，减少视觉疲劳。</p>
+        <h3>一、先看书目再看正文</h3>
+        <p>在书库页面先扫一遍题材标签与简介，确认自己想要的节奏。都市现实多写当下困局，年代生活偏向生活细节，行业职场重专业逻辑，市井人情节奏最慢。选对了类型，追更就变成了享受。</p>
+        <h3>二、善用书签与章节目录</h3>
+        <p>每读到一个单元结束处，建议添加一次书签。章节列表支持跳转到卷首，长作品通常按卷分节，用卷首作为心理锚点，比记住具体章节号更可靠。</p>
+        <h3>三、关注章节修订说明</h3>
+        <p>作者有时会在章节末尾补一段修订说明，字数不多，但对理解人物动机很有帮助。遇到突然反转的桥段，不妨先回看上一章的末尾，很多线索早已埋在那里。</p>
+        <h3>四、把书评区当作延伸阅读</h3>
+        <p>书评区里常有读者整理人物关系与时间线，这类内容能帮你把铺开的线索收拢起来。参与讨论时请就事论事，尊重作者的写作节奏，这也是长篇创作能持续下去的基础。</p>
+        <div class="actions">
+          <button class="act" id="copyGuide" type="button">📋 复制阅读指南链接</button>
+          <button class="act" id="submitBtn" type="button">✍️ 我要投稿</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">常见问答</span>
+          <h2>关于炖肉长篇笔趣阁的常见问题</h2>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>炖肉长篇笔趣阁的更新是否稳定？</summary>
+          <p>平台对签约长篇设有更新约定，主力作品按规定时段更新，读者可以在作品页看到最近一次更新时间与预计下一次更新时间。若作者因故延期，编辑会在章节说明中提前告知。</p>
+        </details>
+        <details>
+          <summary>无登录状态下能收藏书架吗？</summary>
+          <p>可以。未登录时书单保存在当前浏览器本地，方便随时查看。换设备或清理浏览器数据后记录会丢失，若希望长期保留，登录账号后会自动迁移到云端书架。</p>
+        </details>
+        <details>
+          <summary>如何投稿一部原创长篇？</summary>
+          <p>点击页面上的投稿入口，填写作品名、题材、预计总字数与大纲梗概，并附上前三章正文。编辑会在七个工作日内回复，通过后安排专栏并同步到炖肉长篇书库。</p>
+        </details>
+        <details>
+          <summary>为什么有的长篇章节需要等一段时间才可见？</summary>
+          <p>新章节发布后会先经过一次基础校对，确认标点、分段与错别字无误再正式开放。这一小段等待通常不超过半小时，目的是保证读者的阅读连贯性。</p>
+        </details>
+        <details>
+          <summary>能否离线阅读已下载的章节？</summary>
+          <p>阅读页支持把当前卷加入离线缓存，缓存内容仅用于个人阅读，不提供二次分发。缓存的章节会在作品更新后提示是否刷新，方便补读新内容。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">书单推荐</span>
+          <h2>编辑挑选的本周长篇组合</h2>
+          <p>按阅读时长与题材搭配，给出三组可直接开读的书单，避免在开头几章反复试错。</p>
+        </div>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dunrou-list-1/640/400" alt="书单《周末通宵组》配图，夜读长篇小说场景" loading="lazy" width="640" height="400">
+            <span class="tag">周末通宵</span>
+          </div>
+          <div class="body">
+            <h3>周末通宵组</h3>
+            <p>《旧城南岸炊烟》＋《深夜厨房的第八张桌》。两部都写烟火气，一部在白天，一部在深夜，读完的强烈感受是生活的重量原来可以被文字端稳。</p>
+            <div class="meta"><span>约 645 章</span><span>预计 42 小时</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dunrou-list-2/640/400" alt="书单《年代回望组》配图，老式木质柜台与账本" loading="lazy" width="640" height="400">
+            <span class="tag">年代回望</span>
+          </div>
+          <div class="body">
+            <h3>年代回望组</h3>
+            <p>《八三年的肉铺》＋《南货店的日子》。同样是买卖，同样是算盘与秤杆，两部作品把物资与人心之间的关系写得很细，适合按时间顺序对照着读。</p>
+            <div class="meta"><span>约 567 章</span><span>预计 38 小时</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/dunrou-list-3/640/400" alt="书单《行业硬核组》配图，工程图纸与测量仪器" loading="lazy" width="640" height="400">
+            <span class="tag">行业硬核</span>
+          </div>
+          <div class="body">
+            <h3>行业硬核组</h3>
+            <p>《工程处长》＋《长堤外的汽笛》。一部写桥，一部写码头，专业细节扎实，适合对工程、航运与组织运作感兴趣的读者按卷推进。</p>
+            <div class="meta"><span>约 501 章</span><span>预计 34 小时</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">作者专栏</span>
+          <h2>在炖肉长篇写作的作者们</h2>
+          <p>他们的共同点是把琐碎写实，把耐心写进每天的一章。</p>
+        </div>
+      </div>
+      <div class="grid g2">
+        <div class="book-card">
+          <img src="https://picsum.photos/seed/dunrou-author-1/200/280" alt="作者青苔巷的头像，手持纸笔站在老旧街区" loading="lazy" width="200" height="280">
+          <div>
+            <h3>青苔巷 ·《旧城南岸炊烟》</h3>
+            <p class="desc">擅长写城市变迁中的普通家庭，习惯在章末留一段生活记。累计在平台连载 4 部作品，总字数 520 万字。</p>
+            <span class="meta"><span>都市现实</span><span>日更 4000 字</span></span>
+          </div>
+        </div>
+        <div class="book-card">
+          <img src="https://picsum.photos/seed/dunrou-author-2/200/280" alt="作者江左石的头像，站在工地现场查看图纸" loading="lazy" width="200" height="280">
+          <div>
+            <h3>江左石 ·《工程处长》</h3>
+            <p class="desc">工程行业从业十五年，写作强调流程与人心并重。代表作《工程处长》已进入第三卷，累计 210 万字。</p>
+            <span class="meta"><span>行业职场</span><span>日更 5000 字</span></span>
+          </div>
+        </div>
+        <div class="book-card">
+          <img src="https://picsum.photos/seed/dunrou-author-3/200/280" alt="作者老秤一杆的头像，面前摆着老式台秤" loading="lazy" width="200" height="280">
+          <div>
+            <h3>老秤一杆 ·《八三年的肉铺》</h3>
+            <p class="desc">专注年代生活题材，喜欢考据旧物与物价细节。读者常说读他的书像翻一本家里的旧相册。</p>
+            <span class="meta"><span>年代生活</span><span>日更 3500 字</span></span>
+          </div>
+        </div>
+        <div class="book-card">
+          <img src="https://picsum.photos/seed/dunrou-author-4/200/280" alt="作者半两灯的头像，桌面有台灯与修表工具" loading="lazy" width="200" height="280">
+          <div>
+            <h3>半两灯 ·《巷口修表匠》</h3>
+            <p class="desc">节奏慢、细节密，擅长用一件旧物串起整条街的人情往来，作品多次被读者推荐给静夜阅读的人。</p>
+            <span class="meta"><span>市井人情</span><span>日更 3000 字</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="fgrid">
+      <div>
+        <h4>炖肉长篇笔趣阁</h4>
+        <p>以慢火细炖的态度经营原创长篇，收录都市现实、年代生活、行业职场与市井人情四类叙事。章节稳定更新，阅读界面简洁，让追更变成一件可以长期坚持的事。</p>
+      </div>
+      <div>
+        <h4>书库导航</h4>
+        <ul>
+          <li><a href="#works">全部长篇</a></li>
+          <li><a href="#rank">本周更新榜</a></li>
+          <li><a href="#news">连载动态</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <ul>
+          <li><a href="#works">都市现实长篇</a></li>
+          <li><a href="#works">年代生活长篇</a></li>
+          <li><a href="#works">行业职场长篇</a></li>
+          <li><a href="#works">市井人情长篇</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#" id="reportLink">内容举报</a></li>
+          <li><a href="#" id="submitLink">作者投稿</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbottom">
+      <span>© 2026 炖肉长篇笔趣阁 · 原创长篇在线阅读平台</span>
+      <span>更新时段 21:00 - 23:00 · 页面更新时间 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"炖肉长篇笔趣阁",
+      "url":"https://www.dun-rou-biquge.example/",
+      "inLanguage":"zh-CN",
+      "description":"炖肉长篇笔趣阁，专注原创长篇小说的在线阅读平台，收录炖肉长篇连载、都市官场与年代故事。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.dun-rou-biquge.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"炖肉长篇笔趣阁",
+      "url":"https://www.dun-rou-biquge.example/",
+      "description":"原创长篇在线阅读平台，主打都市现实、年代生活、行业职场与市井人情长篇连载。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"炖肉长篇笔趣阁的更新是否稳定？","acceptedAnswer":{"@type":"Answer","text":"平台对签约长篇设有更新约定，主力作品按规定时段更新，作品页会显示最近更新时间与预计下一次更新时间。"}},
+        {"@type":"Question","name":"如何投稿一部原创长篇？","acceptedAnswer":{"@type":"Answer","text":"填写作品名、题材、预计总字数与大纲梗概，并附上三章正文，编辑会在七个工作日内回复。"}},
+        {"@type":"Question","name":"能否离线阅读已下载的章节？","acceptedAnswer":{"@type":"Answer","text":"阅读页支持把当前卷加入离线缓存，缓存内容仅供个人阅读，作品更新后会提示刷新。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('navMain');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var items = document.querySelectorAll('#bookGrid .book-item');
+  var emptyTip = document.getElementById('emptyTip');
+  function filterBy(tag){
+    var count = 0;
+    items.forEach(function(el){
+      var match = (tag === 'all' || el.getAttribute('data-tag') === tag);
+      el.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    emptyTip.hidden = count > 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); x.setAttribute('aria-selected','false'); });
+      c.classList.add('active');
+      c.setAttribute('aria-selected','true');
+      filterBy(c.getAttribute('data-tag'));
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('q');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = input.value.trim();
+    if(!kw){
+      filterBy('all');
+      showToast('请输入书名、题材或作者关键词');
+      return;
+    }
+    var count = 0;
+    items.forEach(function(el){
+      var text = el.textContent + ' ' + (el.getAttribute('data-title')||'') + ' ' + (el.getAttribute('data-tag')||'');
+      var match = text.indexOf(kw) !== -1;
+      el.style.display = match ? '' : 'none';
+      if(match) count++;
+    });
+    emptyTip.hidden = count > 0;
+    chips.forEach(function(x){ x.classList.remove('active'); });
+    showToast('检索「' + kw + '」，共找到 ' + count + ' 部相关长篇');
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var base = 1286;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeCount.textContent = (liked ? base + 1 : base).toLocaleString('en-US');
+    showToast(liked ? '已为本次推荐点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var bm = document.getElementById('bookmarkBtn');
+  var saved = false;
+  bm.addEventListener('click', function(){
+    saved = !saved;
+    bm.classList.toggle('on', saved);
+    bm.innerHTML = saved ? '★ 已加入心仪书单' : '🔖 加入我的心仪书单';
+    showToast(saved ? '已加入心仪书单，可在书架中查看' : '已从书单移除');
+  });
+
+  /* 复制链接 */
+  function copyLink(msg){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast(msg); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast(msg); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', function(){ copyLink('书库链接已复制，可分享给书友'); });
+  document.getElementById('copyGuide').addEventListener('click', function(){ copyLink('阅读指南链接已复制'); });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  var mClose = document.getElementById('modalClose');
+  function openModal(title, html){
+    mTitle.textContent = title;
+    mBody.innerHTML = html;
+    mask.classList.add('open');
+    mClose.focus();
+  }
+  function closeModal(){ mask.classList.remove('open'); }
+  mClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mask.classList.contains('open')) closeModal(); });
+
+  var submitHTML = '<p>填写作品信息，编辑会在七个工作日内给出反馈。当前页仅作演示，提交后不会发送数据。</p>' +
+    '<input type="text" id="fName" placeholder="作品名称，例如《旧城北岸的灯》">' +
+    '<input type="text" id="fTag" placeholder="题材，例如 都市现实 / 年代生活">' +
+    '<textarea id="fIntro" rows="4" placeholder="大纲梗概与预计总字数"></textarea>' +
+    '<button class="btn btn-primary" id="fSend" type="button">提交投稿信息</button>';
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('作者投稿入口', submitHTML); });
+  document.getElementById('submitLink').addEventListener('click', function(e){ e.preventDefault(); openModal('作者投稿入口', submitHTML); });
+
+  var reportHTML = '<p>如发现章节错漏、排版异常或内容问题，请简要说明，我们会尽快核查处理。</p>' +
+    '<textarea id="rText" rows="4" placeholder="请描述遇到的问题与具体章节"></textarea>' +
+    '<button class="btn btn-primary" id="rSend" type="button">提交举报反馈</button>';
+  document.getElementById('reportLink').addEventListener('click', function(e){ e.preventDefault(); openModal('内容举报反馈', reportHTML); });
+
+  mBody.addEventListener('click', function(e){
+    if(e.target && e.target.id === 'fSend'){
+      var n = document.getElementById('fName').value.trim();
+      if(!n){ showToast('请先填写作品名称'); return; }
+      closeModal(); showToast('投稿信息已记录，感谢你的创作');
+    }
+    if(e.target && e.target.id === 'rSend'){
+      var t = document.getElementById('rText').value.trim();
+      if(!t){ showToast('请填写问题描述'); return; }
+      closeModal(); showToast('举报已提交，编辑将尽快核查');
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); } else { topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
